@@ -1,0 +1,28 @@
+{
+  "id": "/",
+  "name": "QFS Web3 Assets Backup",
+  "short_name": "QFS Vault",
+  "description": "Secure your assets in the Quantum era.",
+  "start_url": "/auth/user/login",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/qfslogo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/qfslogo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["finance"],
+  "prefer_related_applications": false
+}
