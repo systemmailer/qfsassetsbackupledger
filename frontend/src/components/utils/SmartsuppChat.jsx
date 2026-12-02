@@ -10,7 +10,7 @@ const SmartsuppChat = () => {
     if (isStandalone) return
 
     window._smartsupp = window._smartsupp || {};
-    window._smartsupp.key = '25fe53ad861aebd5122ad8c697162184e601037c';
+    window._smartsupp.key = '45a265c07affcfc19bf26d1ebfb4aeb248da59a6';
 
     const script = document.createElement('script');
     script.type = 'text/javascript';
