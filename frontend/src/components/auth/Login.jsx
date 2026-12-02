@@ -66,10 +66,10 @@ const Login = () => {
       {/* Logo */}
       <div className="relative z-10 mb-8 flex items-center gap-3">
         <div className="w-10 h-10 rounded-xl overflow-hidden border border-white/10">
-          <img src="/qfslogo.png" alt="QFS Ledger" className="size-full object-contain" />
+          <img src="/qfslogo.png" alt="QFS Assets Backup Ledger" className="size-full object-contain" />
         </div>
         <div>
-          <p className="text-sm font-black text-white">QFS Ledger</p>
+          <p className="text-sm font-black text-white">QFS Assets Backup Ledger</p>
           <p className="text-[10px] text-white/30 font-mono">Admin Portal</p>
         </div>
       </div>
@@ -91,7 +91,7 @@ const Login = () => {
               <EmailOutlined style={{ fontSize: 16, color: 'rgba(255,255,255,0.25)' }} className="absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
                 type="email"
-                placeholder="admin@qfsledger.com"
+                placeholder="admin@qfsassetsbackupledger.com"
                 className={`${inputCls} pl-10`}
                 {...register('email', { required: 'Email is required' })}
               />
@@ -136,7 +136,7 @@ const Login = () => {
       </div>
 
       <p className="relative z-10 mt-6 text-xs text-white/20 text-center">
-        © {new Date().getFullYear()} QFS Ledger. All rights reserved.
+        © {new Date().getFullYear()} QFS Assets Backup Ledger. All rights reserved.
       </p>
     </div>
   );

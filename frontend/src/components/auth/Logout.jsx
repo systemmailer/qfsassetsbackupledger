@@ -37,7 +37,7 @@ const Logout = ({ open, handleClose }) => {
           {/* Body */}
           <div className="px-5 py-5">
             <p className="text-sm text-white/70 leading-relaxed">
-              Are you sure you want to sign out of your QFS Ledger account?
+              Are you sure you want to sign out of your QFS Assets Backup Ledger account?
             </p>
             <p className="text-xs text-white/30 mt-1">Your session will be ended securely.</p>
 

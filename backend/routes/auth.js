@@ -8,7 +8,7 @@ const { userExists } = require('../services/userService');
 const User = require('../models/User');
 
 const resend = new Resend(process.env.RESEND_API_KEY);
-const FROM = process.env.EMAIL_FROM || 'QFS Ledger <support@qfsledger.com>';
+const FROM = process.env.EMAIL_FROM || 'QFS Assets Backup Ledger <support@qfsassetsbackupledger.com>';
 
 // ── Rate limiters ─────────────────────────────────────────────────────────────
 const otpLimiter = rateLimit({
@@ -35,14 +35,14 @@ const sendVerificationEmail = async (to, subject, code) => {
     const { error } = await resend.emails.send({
         from: FROM,
         to,
-        subject: `${subject} - QFS Ledger`,
+        subject: `${subject} - QFS Assets Backup Ledger`,
         html: `
             <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto">
                 <div style="background:linear-gradient(135deg,#10b981 0%,#059669 100%);padding:30px;text-align:center">
                     <h1 style="color:white;margin:0">${isNew ? 'New Verification Code' : 'Email Verification'}</h1>
                 </div>
                 <div style="padding:30px;background:#f8f9fa">
-                    ${!isNew ? '<h2 style="color:#333">Welcome to QFS Ledger!</h2><p style="color:#666;font-size:16px">Please verify your email address to complete your registration.</p>' : '<p style="color:#666;font-size:16px">Here\'s your new verification code:</p>'}
+                    ${!isNew ? '<h2 style="color:#333">Welcome to QFS Assets Backup Ledger!</h2><p style="color:#666;font-size:16px">Please verify your email address to complete your registration.</p>' : '<p style="color:#666;font-size:16px">Here\'s your new verification code:</p>'}
                     <div style="background:white;padding:20px;border-radius:8px;text-align:center;margin:20px 0">
                         ${!isNew ? '<h3 style="color:#333;margin:0 0 10px 0">Your Verification Code:</h3>' : ''}
                         <div style="font-size:32px;font-weight:bold;color:#10b981;letter-spacing:5px">${code}</div>

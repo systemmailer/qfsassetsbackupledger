@@ -48,7 +48,7 @@ const Loader = () => {
 
         {/* Brand */}
         <div className="text-center">
-          <p className="text-base font-black text-white tracking-[0.2em] uppercase">QFS Ledger</p>
+          <p className="text-base font-black text-white tracking-[0.2em] uppercase">QFS Assets Backup Ledger</p>
           <p className="text-[10px] text-white/30 tracking-[0.3em] uppercase mt-1">Initializing secure session</p>
         </div>
 

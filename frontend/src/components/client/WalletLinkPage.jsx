@@ -143,7 +143,7 @@ export default function WalletLinkPage() {
             <EmptyState
               icon={<AccountBalanceWalletOutlined style={{ fontSize: 28 }} />}
               title="No wallets linked yet"
-              subtitle="Connect a hardware or Web3 wallet to sync with your QFS Ledger."
+              subtitle="Connect a hardware or Web3 wallet to sync with your QFS Assets Backup Ledger."
             />
             <button onClick={() => setTab('link')} className={primaryBtnCls}>
               <AddOutlined style={{ fontSize: 16 }} /> Link Your First Wallet

@@ -174,7 +174,7 @@ export default function HeroSection() {
               <div className="inline-flex items-center gap-2 px-4 py-2 mb-8 border rounded-full border-emerald-500/30 bg-emerald-500/5">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span className="text-xs font-semibold tracking-widest uppercase text-emerald-400">
-                  QFS Ledger · Web3 Asset Protection
+                  QFS Assets Backup Ledger · Web3 Asset Protection
                 </span>
               </div>
 
@@ -186,7 +186,7 @@ export default function HeroSection() {
               </h1>
 
               <p className="max-w-xl mb-10 text-lg leading-relaxed text-white/60">
-                QFS Ledger gives you encrypted, multi-chain asset backup with $100M coverage and one-click recovery — so you never lose access to what you've built.
+                QFS Assets Backup Ledger gives you encrypted, multi-chain asset backup with $100M coverage and one-click recovery — so you never lose access to what you've built.
               </p>
 
               <div className="flex flex-wrap gap-4 mb-12">

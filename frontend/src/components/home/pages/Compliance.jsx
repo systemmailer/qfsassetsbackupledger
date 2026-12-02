@@ -11,7 +11,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'QFS Ledger operates in compliance with applicable international financial services regulations',
+          'QFS Assets Backup Ledger operates in compliance with applicable international financial services regulations',
           'We adhere to Financial Action Task Force (FATF) recommendations on virtual asset service providers',
           'Our KYC/AML program is designed to meet or exceed regulatory standards in all jurisdictions we serve',
           'We maintain ongoing relationships with legal and compliance advisors to monitor regulatory developments',
@@ -100,7 +100,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'QFS Ledger maintains insurance coverage for digital asset backup operations',
+          'QFS Assets Backup Ledger maintains insurance coverage for digital asset backup operations',
           'Coverage details are available to verified users upon request',
           'Insurance coverage does not extend to losses resulting from user error, forgotten credentials, or voluntary transfers',
           'Coverage limits and terms are subject to the insurance policy in force at the time of any claim',
@@ -133,7 +133,7 @@ const SECTIONS = [
           'We publish an annual compliance summary available to users upon request',
           'Material regulatory changes that affect users are communicated via email and in-app notifications',
           'We maintain audit logs of all compliance-related decisions and actions',
-          'Compliance inquiries can be directed to support@qfsledger.com',
+          'Compliance inquiries can be directed to support@qfsassetsbackupledger.com',
         ],
       },
     ],
@@ -174,7 +174,7 @@ export default function Compliance() {
 
           <div className="mt-8 p-5 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 text-left">
             <p className="text-sm text-white/65 leading-relaxed">
-              <strong className="text-white">QFS Ledger</strong> is committed to operating with full regulatory compliance. This document outlines our approach to KYC, AML, data protection, security standards, and sanctions compliance. We believe transparency in our compliance practices builds the trust our users deserve.
+              <strong className="text-white">QFS Assets Backup Ledger</strong> is committed to operating with full regulatory compliance. This document outlines our approach to KYC, AML, data protection, security standards, and sanctions compliance. We believe transparency in our compliance practices builds the trust our users deserve.
             </p>
           </div>
         </motion.div>
@@ -218,14 +218,14 @@ export default function Compliance() {
           <VerifiedUserOutlined style={{ fontSize: 24, color: '#10b981', marginBottom: 8 }} />
           <p className="text-sm text-white/60 leading-relaxed">
             Compliance inquiries? Contact us at{' '}
-            <a href="mailto:support@qfsledger.com" className="text-emerald-400 hover:text-emerald-300 transition-colors duration-200">
-              support@qfsledger.com
+            <a href="mailto:support@qfsassetsbackupledger.com" className="text-emerald-400 hover:text-emerald-300 transition-colors duration-200">
+              support@qfsassetsbackupledger.com
             </a>
           </p>
         </motion.div>
 
         <p className="text-center text-xs text-white/20 mt-8 pb-10">
-          © {new Date().getFullYear()} QFS Ledger. All rights reserved.
+          © {new Date().getFullYear()} QFS Assets Backup Ledger. All rights reserved.
         </p>
       </div>
     </div>

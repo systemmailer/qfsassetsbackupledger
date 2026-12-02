@@ -23,7 +23,7 @@ import baseURL from '../../shared/baseURL';
 
 const FAQS = [
   {
-    q: 'How does QFS Ledger protect my assets?',
+    q: 'How does QFS Assets Backup Ledger protect my assets?',
     a: 'QFS uses Kyber-1024 post-quantum encryption to encrypt your assets, then shards and distributes them across 12 global nodes. Even if multiple nodes are compromised, your assets remain fully protected and recoverable.',
   },
   {
@@ -145,7 +145,7 @@ export default function Support() {
               {
                 icon: <EmailOutlined fontSize="large" />,
                 title: 'Email Support',
-                value: 'support@qfsledger.com',
+                value: 'support@qfsassetsbackupledger.com',
                 sub: 'Response within 1 hour',
                 color: '#a855f7',
               },

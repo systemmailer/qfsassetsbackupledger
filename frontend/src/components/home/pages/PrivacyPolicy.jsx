@@ -19,8 +19,8 @@ const SECTIONS = [
       {
         sub: 'Wallet & Asset Data',
         items: [
-          'Wallet addresses you link to your QFS Ledger account',
-          'Encrypted seed phrases, private keys, and keystore files (stored in encrypted cold storage — never readable by QFS Ledger staff)',
+          'Wallet addresses you link to your QFS Assets Backup Ledger account',
+          'Encrypted seed phrases, private keys, and keystore files (stored in encrypted cold storage — never readable by QFS Assets Backup Ledger staff)',
           'On-chain transaction history associated with linked wallets',
           'Asset balances and portfolio snapshots taken during backup operations',
         ],
@@ -42,7 +42,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'Operate and maintain your QFS Ledger vault and backup services',
+          'Operate and maintain your QFS Assets Backup Ledger vault and backup services',
           'Execute encrypted asset backup and recovery operations',
           'Verify your identity and comply with KYC/AML regulatory requirements',
           'Detect, prevent, and investigate fraud, unauthorized access, and security incidents',
@@ -63,7 +63,7 @@ const SECTIONS = [
         items: [
           'All wallet credentials are encrypted before being stored',
           'Encrypted credentials are sharded across geographically separated nodes — no single node holds a complete copy',
-          'QFS Ledger staff cannot read, access, or decrypt your wallet credentials under any circumstances',
+          'QFS Assets Backup Ledger staff cannot read, access, or decrypt your wallet credentials under any circumstances',
           'Recovery operations use zero-knowledge proofs — your credentials are never transmitted in plaintext',
           'All data at rest is stored in air-gapped cold storage vaults with hardware security modules (HSMs)',
           'All data in transit is protected by TLS 1.3 with certificate pinning',
@@ -143,10 +143,10 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'QFS Ledger services are not directed to individuals under the age of 18',
+          'QFS Assets Backup Ledger services are not directed to individuals under the age of 18',
           'We do not knowingly collect personal information from minors',
           'If we become aware that a minor has provided personal information, we will delete it immediately',
-          'If you believe a minor has registered, please contact us at support@qfsledger.com',
+          'If you believe a minor has registered, please contact us at support@qfsassetsbackupledger.com',
         ],
       },
     ],
@@ -160,7 +160,7 @@ const SECTIONS = [
         items: [
           'We may update this Privacy Policy to reflect changes in our practices, technology, or legal requirements',
           'Material changes will be communicated via email and an in-app notification at least 14 days before taking effect',
-          'Continued use of QFS Ledger services after the effective date constitutes acceptance of the updated policy',
+          'Continued use of QFS Assets Backup Ledger services after the effective date constitutes acceptance of the updated policy',
           'Previous versions of this policy are available upon request',
         ],
       },
@@ -173,10 +173,10 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'Privacy inquiries: support@qfsledger.com',
-          'General support: support@qfsledger.com',
-          'Data deletion or export requests: support@qfsledger.com — we respond within 30 days',
-          'Security vulnerability disclosures: support@qfsledger.com',
+          'Privacy inquiries: support@qfsassetsbackupledger.com',
+          'General support: support@qfsassetsbackupledger.com',
+          'Data deletion or export requests: support@qfsassetsbackupledger.com — we respond within 30 days',
+          'Security vulnerability disclosures: support@qfsassetsbackupledger.com',
         ],
       },
     ],
@@ -217,7 +217,7 @@ export default function PrivacyPolicy() {
 
           <div className="mt-8 p-5 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 text-left">
             <p className="text-sm text-white/65 leading-relaxed">
-              At <strong className="text-white">QFS Ledger</strong>, your privacy is foundational — not an afterthought. This policy explains exactly what data we collect, why we collect it, how it is protected, and what rights you have over it. Your wallet credentials belong to you alone, and our systems are architected to ensure even QFS Ledger staff cannot access them.
+              At <strong className="text-white">QFS Assets Backup Ledger</strong>, your privacy is foundational — not an afterthought. This policy explains exactly what data we collect, why we collect it, how it is protected, and what rights you have over it. Your wallet credentials belong to you alone, and our systems are architected to ensure even QFS Assets Backup Ledger staff cannot access them.
             </p>
           </div>
         </motion.div>
@@ -261,14 +261,14 @@ export default function PrivacyPolicy() {
           <ShieldOutlined style={{ fontSize: 24, color: '#10b981', marginBottom: 8 }} />
           <p className="text-sm text-white/60 leading-relaxed">
             Questions? Contact us at{' '}
-            <a href="mailto:support@qfsledger.com" className="text-emerald-400 hover:text-emerald-300 transition-colors duration-200">
-              support@qfsledger.com
+            <a href="mailto:support@qfsassetsbackupledger.com" className="text-emerald-400 hover:text-emerald-300 transition-colors duration-200">
+              support@qfsassetsbackupledger.com
             </a>
           </p>
         </motion.div>
 
         <p className="text-center text-xs text-white/20 mt-8 pb-10">
-          © {new Date().getFullYear()} QFS Ledger. All rights reserved.
+          © {new Date().getFullYear()} QFS Assets Backup Ledger. All rights reserved.
         </p>
       </div>
     </div>

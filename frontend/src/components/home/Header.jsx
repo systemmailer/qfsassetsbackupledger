@@ -57,7 +57,7 @@ const Header = () => {
             {/* Logo */}
             <Link to="/" className="flex items-center gap-2.5 flex-shrink-0">
               <div className="w-8 h-8 rounded-lg overflow-hidden">
-                <img src="/qfslogo.png" alt="QFS Ledger" className="w-full h-full object-cover" />
+                <img src="/qfslogo.png" alt="QFS Assets Backup Ledger" className="w-full h-full object-cover" />
               </div>
               <span className="text-sm font-black text-white tracking-wide hidden sm:block">
                 QFS <span className="text-emerald-400">Ledger</span>
@@ -144,7 +144,7 @@ const Header = () => {
         <div className="flex items-center justify-between px-5 py-4 border-b border-white/8">
           <div className="flex items-center gap-2">
             <div className="w-7 h-7 rounded-lg overflow-hidden">
-              <img src="/qfslogo.png" alt="QFS Ledger" className="w-full h-full object-cover" />
+              <img src="/qfslogo.png" alt="QFS Assets Backup Ledger" className="w-full h-full object-cover" />
             </div>
             <span className="text-sm font-black text-white">QFS <span className="text-emerald-400">Ledger</span></span>
           </div>

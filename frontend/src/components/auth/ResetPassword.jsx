@@ -43,10 +43,10 @@ const ResetPassword = () => {
       {/* Logo */}
       <div className="relative z-10 mb-8 flex items-center gap-3">
         <div className="w-10 h-10 rounded-xl overflow-hidden border border-white/10">
-          <img src="/qfslogo.png" alt="QFS Ledger" className="size-full object-contain" />
+          <img src="/qfslogo.png" alt="QFS Assets Backup Ledger" className="size-full object-contain" />
         </div>
         <div>
-          <p className="text-sm font-black text-white">QFS Ledger</p>
+          <p className="text-sm font-black text-white">QFS Assets Backup Ledger</p>
           <p className="text-[10px] text-white/30 font-mono">Web3 Asset Backup</p>
         </div>
       </div>

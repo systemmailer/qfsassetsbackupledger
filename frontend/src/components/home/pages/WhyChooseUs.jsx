@@ -118,7 +118,7 @@ export default function WhyChooseUs() {
           transition={{ duration: 0.7 }}
           className="text-center mb-16"
         >
-          <p className="text-xs font-bold tracking-widest text-qfs-purple uppercase mb-3">Why QFS Ledger</p>
+          <p className="text-xs font-bold tracking-widest text-qfs-purple uppercase mb-3">Why QFS Assets Backup Ledger</p>
           <h2 className="text-4xl md:text-5xl font-black text-white font-display mb-5">
             Built differently,{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-qfs-purple to-qfs-cyan">

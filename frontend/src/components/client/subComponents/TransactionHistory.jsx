@@ -48,7 +48,7 @@ const TransactionHistory = () => {
       <div className="px-4 py-6 mx-auto max-w-3xl sm:px-6">
         <div className="mb-6">
           <h1 className="text-xl font-bold text-white">Transaction History</h1>
-          <p className="text-sm text-white/40 mt-0.5">All your QFS Ledger account activity</p>
+          <p className="text-sm text-white/40 mt-0.5">All your QFS Assets Backup Ledger account activity</p>
         </div>
 
         {/* Filter Tabs */}

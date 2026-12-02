@@ -145,7 +145,7 @@ export default function QFSSystemSection() {
             </span>
           </h2>
           <p className="max-w-2xl mx-auto text-lg text-white/50 leading-relaxed">
-            QFS Ledger isn\'t a blockchain — it\'s a quantum-secured infrastructure layer that sits on top of existing chains, adding a recoverable backup without changing how you hold assets.
+            QFS Assets Backup Ledger isn\'t a blockchain — it\'s a quantum-secured infrastructure layer that sits on top of existing chains, adding a recoverable backup without changing how you hold assets.
           </p>
         </motion.div>
 

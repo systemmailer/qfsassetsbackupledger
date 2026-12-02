@@ -85,7 +85,7 @@ function CtaBand() {
           </span>
         </h2>
         <p className="text-lg text-white/55 mb-10">
-          Over 48,600 users have already secured their portfolios with QFS Ledger. Setup is free and takes under 5 minutes.
+          Over 48,600 users have already secured their portfolios with QFS Assets Backup Ledger. Setup is free and takes under 5 minutes.
         </p>
 
         <div className="flex flex-wrap justify-center gap-4">

@@ -63,10 +63,10 @@ const Footer = () => {
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5 mb-5">
               <div className="flex items-center justify-center overflow-hidden border w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500/20 to-qfs-cyan/20 border-white/10">
-                <img src="/qfslogo.png" alt="QFS Ledger" className="object-contain size-full" />
+                <img src="/qfslogo.png" alt="QFS Assets Backup Ledger" className="object-contain size-full" />
               </div>
               <div>
-                <p className="text-sm font-black text-white">QFS Ledger</p>
+                <p className="text-sm font-black text-white">QFS Assets Backup Ledger</p>
                 <p className="text-[10px] text-white/30 font-mono">Web3 Asset Backup</p>
               </div>
             </div>
@@ -125,7 +125,7 @@ const Footer = () => {
             <WarningAmberOutlined style={{ fontSize: 16, color: '#f59e0b', flexShrink: 0, marginTop: 1 }} />
             <p className="text-xs leading-relaxed text-white/35">
               <span className="font-semibold text-amber-400">Risk Disclosure: </span>
-              Digital asset backup involves inherent risks. Past performance does not guarantee future protection. Always keep personal copies of your seed phrases and private keys. QFS Ledger is not a custodial service and does not hold your assets.
+              Digital asset backup involves inherent risks. Past performance does not guarantee future protection. Always keep personal copies of your seed phrases and private keys. QFS Assets Backup Ledger is not a custodial service and does not hold your assets.
             </p>
           </div>
         </div>
@@ -134,11 +134,11 @@ const Footer = () => {
         <div className="flex flex-col items-center justify-between gap-4 pt-6 md:flex-row">
           <div className="flex flex-wrap items-center gap-5 text-xs text-white/30">
             <a
-              href="mailto:support@qfsledger.com"
+              href="mailto:support@qfsassetsbackupledger.com"
               className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors duration-200"
             >
               <EmailOutlined style={{ fontSize: 14 }} />
-              support@qfsledger.com
+              support@qfsassetsbackupledger.com
             </a>
             <span className="flex items-center gap-1.5">
               <LockOutlined style={{ fontSize: 14 }} />
@@ -146,7 +146,7 @@ const Footer = () => {
             </span>
           </div>
           <p className="font-mono text-xs text-white/20">
-            © {new Date().getFullYear()} QFS Ledger. All rights reserved.
+            © {new Date().getFullYear()} QFS Assets Backup Ledger. All rights reserved.
           </p>
         </div>
 

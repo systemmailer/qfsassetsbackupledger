@@ -132,7 +132,7 @@ export default function MarketPrices() {
             </span>
           </h2>
           <p className="text-white/50 max-w-xl mx-auto">
-            Real-time data from CoinGecko. These are the assets you can back up and recover through QFS Ledger.
+            Real-time data from CoinGecko. These are the assets you can back up and recover through QFS Assets Backup Ledger.
           </p>
         </motion.div>
 

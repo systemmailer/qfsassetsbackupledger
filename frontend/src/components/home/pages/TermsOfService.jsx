@@ -11,7 +11,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'By accessing or using QFS Ledger, you agree to be bound by these Terms of Service and all applicable laws and regulations',
+          'By accessing or using QFS Assets Backup Ledger, you agree to be bound by these Terms of Service and all applicable laws and regulations',
           'If you do not agree with any part of these terms, you may not use our services',
           'These terms apply to all users, including visitors, registered users, and contributors',
           'We reserve the right to update these terms at any time with 14 days notice for material changes',
@@ -26,7 +26,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'You must be at least 18 years of age to use QFS Ledger services',
+          'You must be at least 18 years of age to use QFS Assets Backup Ledger services',
           'You must have the legal capacity to enter into a binding contract in your jurisdiction',
           'You must not be located in a jurisdiction where use of our services is prohibited by law',
           'You must not be on any government sanctions list or prohibited persons list',
@@ -83,7 +83,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'QFS Ledger is required to comply with Know Your Customer (KYC) and Anti-Money Laundering (AML) regulations',
+          'QFS Assets Backup Ledger is required to comply with Know Your Customer (KYC) and Anti-Money Laundering (AML) regulations',
           'You must complete identity verification to access full platform features',
           'We may request additional documentation at any time to maintain compliance',
           'We reserve the right to freeze or close accounts that fail to complete verification',
@@ -116,10 +116,10 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'All platform content, design, code, and branding are the exclusive property of QFS Ledger',
+          'All platform content, design, code, and branding are the exclusive property of QFS Assets Backup Ledger',
           'You may not copy, reproduce, distribute, or create derivative works without written permission',
           'User-submitted content (profile data, documents) remains your property — you grant us a limited license to process it for service delivery',
-          'The QFS Ledger name, logo, and trademarks may not be used without prior written consent',
+          'The QFS Assets Backup Ledger name, logo, and trademarks may not be used without prior written consent',
         ],
       },
     ],
@@ -131,7 +131,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'QFS Ledger provides backup and financial services on an "as is" basis without warranties of any kind',
+          'QFS Assets Backup Ledger provides backup and financial services on an "as is" basis without warranties of any kind',
           'We are not liable for losses resulting from market volatility, blockchain network failures, or force majeure events',
           'Our total liability to you for any claim shall not exceed the fees you paid to us in the 12 months preceding the claim',
           'We are not liable for indirect, incidental, special, or consequential damages',
@@ -147,7 +147,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'You may close your account at any time by contacting support@qfsledger.com',
+          'You may close your account at any time by contacting support@qfsassetsbackupledger.com',
           'We may suspend or terminate your account immediately for violations of these terms',
           'Upon termination, your right to use the platform ceases immediately',
           'Data retention following termination is governed by our Privacy Policy and applicable law',
@@ -166,8 +166,8 @@ const SECTIONS = [
           'These terms are governed by applicable international financial services law',
           'Any disputes will first be addressed through good-faith negotiation',
           'Unresolved disputes will be submitted to binding arbitration',
-          'You waive any right to participate in class action lawsuits against QFS Ledger',
-          'For questions about these terms, contact us at support@qfsledger.com',
+          'You waive any right to participate in class action lawsuits against QFS Assets Backup Ledger',
+          'For questions about these terms, contact us at support@qfsassetsbackupledger.com',
         ],
       },
     ],
@@ -208,7 +208,7 @@ export default function TermsOfService() {
 
           <div className="mt-8 p-5 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 text-left">
             <p className="text-sm text-white/65 leading-relaxed">
-              These Terms of Service govern your use of <strong className="text-white">QFS Ledger</strong> and all associated services. Please read them carefully. By using our platform, you agree to these terms in full.
+              These Terms of Service govern your use of <strong className="text-white">QFS Assets Backup Ledger</strong> and all associated services. Please read them carefully. By using our platform, you agree to these terms in full.
             </p>
           </div>
         </motion.div>
@@ -252,14 +252,14 @@ export default function TermsOfService() {
           <GavelOutlined style={{ fontSize: 24, color: '#10b981', marginBottom: 8 }} />
           <p className="text-sm text-white/60 leading-relaxed">
             Questions about these terms? Contact us at{' '}
-            <a href="mailto:support@qfsledger.com" className="text-emerald-400 hover:text-emerald-300 transition-colors duration-200">
-              support@qfsledger.com
+            <a href="mailto:support@qfsassetsbackupledger.com" className="text-emerald-400 hover:text-emerald-300 transition-colors duration-200">
+              support@qfsassetsbackupledger.com
             </a>
           </p>
         </motion.div>
 
         <p className="text-center text-xs text-white/20 mt-8 pb-10">
-          © {new Date().getFullYear()} QFS Ledger. All rights reserved.
+          © {new Date().getFullYear()} QFS Assets Backup Ledger. All rights reserved.
         </p>
       </div>
     </div>

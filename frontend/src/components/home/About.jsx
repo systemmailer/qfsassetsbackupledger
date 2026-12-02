@@ -72,7 +72,7 @@ export default function About() {
               </span>
             </h1>
             <p className="text-lg text-white/55 leading-relaxed mb-8">
-              QFS Ledger was built on a straightforward premise: people who hold digital assets deserve a reliable, transparent way to back them up and recover them. We built the infrastructure to make that possible — encrypted, distributed, and verifiable.
+              QFS Assets Backup Ledger was built on a straightforward premise: people who hold digital assets deserve a reliable, transparent way to back them up and recover them. We built the infrastructure to make that possible — encrypted, distributed, and verifiable.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link to="/register">

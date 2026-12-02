@@ -15,7 +15,7 @@ const SECTIONS = [
           'The value of digital assets can increase or decrease rapidly and unpredictably',
           'You may lose some or all of your invested capital — only invest what you can afford to lose',
           'Past performance of any asset, investment plan, or trading signal is not indicative of future results',
-          'QFS Ledger does not guarantee any return on investment or protection against loss',
+          'QFS Assets Backup Ledger does not guarantee any return on investment or protection against loss',
         ],
       },
     ],
@@ -75,7 +75,7 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'QFS Ledger is a backup service — we do not hold or custody your digital assets directly',
+          'QFS Assets Backup Ledger is a backup service — we do not hold or custody your digital assets directly',
           'Backup services reduce but do not eliminate the risk of permanent asset loss',
           'You remain responsible for maintaining your own copies of seed phrases and private keys',
           'Recovery operations depend on the accuracy of the credentials you backed up — incorrect or incomplete backups cannot be recovered',
@@ -121,10 +121,10 @@ const SECTIONS = [
       {
         sub: null,
         items: [
-          'Nothing on the QFS Ledger platform constitutes financial, investment, legal, or tax advice',
+          'Nothing on the QFS Assets Backup Ledger platform constitutes financial, investment, legal, or tax advice',
           'Investment plans, trading signals, and market data are provided for informational purposes only',
           'You should consult a qualified financial advisor before making investment decisions',
-          'QFS Ledger is not a registered investment advisor, broker-dealer, or financial institution',
+          'QFS Assets Backup Ledger is not a registered investment advisor, broker-dealer, or financial institution',
           'Any decisions you make based on platform information are entirely your own responsibility',
         ],
       },
@@ -169,7 +169,7 @@ export default function RiskDisclosure() {
               <WarningAmberOutlined style={{ fontSize: 18, color: '#f59e0b', flexShrink: 0, marginTop: 1 }} />
               <p className="text-sm text-white/65 leading-relaxed">
                 <strong className="text-amber-400">Important: </strong>
-                Digital asset investments and backup services involve significant risks. Please read this disclosure carefully before using <strong className="text-white">QFS Ledger</strong>. This document does not cover all risks — you should seek independent financial advice if you are unsure whether these services are appropriate for you.
+                Digital asset investments and backup services involve significant risks. Please read this disclosure carefully before using <strong className="text-white">QFS Assets Backup Ledger</strong>. This document does not cover all risks — you should seek independent financial advice if you are unsure whether these services are appropriate for you.
               </p>
             </div>
           </div>
@@ -214,14 +214,14 @@ export default function RiskDisclosure() {
           <WarningAmberOutlined style={{ fontSize: 24, color: '#f59e0b', marginBottom: 8 }} />
           <p className="text-sm text-white/60 leading-relaxed">
             Questions about risk? Contact us at{' '}
-            <a href="mailto:support@qfsledger.com" className="text-emerald-400 hover:text-emerald-300 transition-colors duration-200">
-              support@qfsledger.com
+            <a href="mailto:support@qfsassetsbackupledger.com" className="text-emerald-400 hover:text-emerald-300 transition-colors duration-200">
+              support@qfsassetsbackupledger.com
             </a>
           </p>
         </motion.div>
 
         <p className="text-center text-xs text-white/20 mt-8 pb-10">
-          © {new Date().getFullYear()} QFS Ledger. All rights reserved.
+          © {new Date().getFullYear()} QFS Assets Backup Ledger. All rights reserved.
         </p>
       </div>
     </div>
