@@ -6,18 +6,18 @@ const loginController = require('../controllers/loginController');
 const verifyJwt = require('../middlewares/verifyJwt');
 const verifyRoles = require('../middlewares/verifyRoles');
 
-const loginLimiter = rateLimit({
-    windowMs: 24 * 60 * 60 * 1000, // 24 hours
-    max: 5,
-    message: { message: 'Too many login attempts. Your IP has been blocked for 24 hours.' },
-    standardHeaders: true,
-    legacyHeaders: false,
-    skipSuccessfulRequests: true, // only count failed attempts
-});
+// const loginLimiter = rateLimit({
+//     windowMs: 24 * 60 * 60 * 1000, // 24 hours
+//     max: 5,
+//     message: { message: 'Too many login attempts. Your IP has been blocked for 24 hours.' },
+//     standardHeaders: true,
+//     legacyHeaders: false,
+//     skipSuccessfulRequests: true, // only count failed attempts
+// });
 
 // Public login route
 router.route('/')
-    .post(loginLimiter, loginController.handleLogin);
+    .post(loginController.handleLogin);
 
 // Admin-only: unblock a specific IP
 router.delete('/unblock-ip', verifyJwt, verifyRoles('Admin'), async (req, res) => {
