@@ -1,6 +1,5 @@
 const express = require('express');
 const router = express.Router();
-const fileUpload = require('express-fileupload');
 const filesPayloadExists = require('../middlewares/filesPayloadExists');
 const fileExtLimiter = require('../middlewares/fileExtLimiter');
 const filesSizeLimiter = require('../middlewares/filiesSizeLimiter');
@@ -17,7 +16,6 @@ cloudinary.config({
 router.post('/', 
   verifyJWT,
   verifyRoles('Client'),
-  fileUpload({ createParentPath: true }),
   filesPayloadExists,
   fileExtLimiter([".png", ".jpg", ".jpeg", ".webp", ".pdf"]),
   filesSizeLimiter,
@@ -49,7 +47,6 @@ router.post('/',
 router.post('/admin',
   verifyJWT,
   verifyRoles('Admin'),
-  fileUpload({ createParentPath: true }),
   filesPayloadExists,
   fileExtLimiter([".png", ".jpg", ".jpeg", ".webp"]),
   filesSizeLimiter,
