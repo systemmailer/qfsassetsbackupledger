@@ -26,7 +26,7 @@
   },
   "name": "backend",
   "version": "1.0.0",
-  "description": "investment app",
+  "description": "my app",
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server",
