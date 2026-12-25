@@ -62,6 +62,9 @@ app.get('/api/crypto-news', async (req, res) => {
     }
 });
 
+// Keep-alive ping endpoint
+app.get('/api/ping', (req, res) => res.json({ ok: true, t: Date.now() }));
+
 // ── JWT-protected routes ─────────────────────────────────────────────────────
 app.use(verifyJwt);
 
@@ -111,5 +114,18 @@ app.get('*/', (req, res) => {
 app.use(errorLogger);
 
 mongoose.connection.once('open', async () => {
-    app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+    app.listen(PORT, () => {
+        console.log(`Server running on port ${PORT}`);
+
+        // Keep-alive ping every 10 minutes to prevent Render free tier spin-down
+        const SELF_URL = process.env.RENDER_EXTERNAL_URL || `http://localhost:${PORT}`;
+        setInterval(async () => {
+            try {
+                await axios.get(`${SELF_URL}/api/ping`);
+                console.log('[keep-alive] ping ok');
+            } catch (e) {
+                console.warn('[keep-alive] ping failed:', e.message);
+            }
+        }, 10 * 60 * 1000);
+    });
 });
